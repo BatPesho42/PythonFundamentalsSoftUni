@@ -1,0 +1,4 @@
+USD_TO_BGN_RATE=1.79549
+USD=float(input())
+BGN=USD*USD_TO_BGN_RATE
+print(BGN)
